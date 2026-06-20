@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-catalog",
+  "version": "1.0.0",
+  "description": "E-commerce Catalog with 100+ products, filtering, shopping cart, and client-side routing.",
+  "main": "js/app.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
